@@ -1,0 +1,164 @@
+global coverage_group 0 0 kk_env_pkg::kk_coverage::cov_trans __coverage_kk_coverage.cov_trans unused_kk_coverage_cov_trans_loop_label kk_env_pkg 0 0 0 0 0  ( 0 
+)
+ 1 1
+ 0 69 /DATA/home/edu029/KK_UVM_VIP/kk/sim/build/../../KK_VIP/kk_coverage.sv
+ 6 0 0 0 1 0 0 0 0  1
+0
+0
+0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 100 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_11
+ 0
+ 100 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_10
+0
+0
+0
+64
+0
+ 0
+
+4
+0
+2
+0
+ 4 ADDR 10 0 0 0 0 0 0 97 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn 97 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 16 0 0 1 0 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_2
+ 0
+ 0
+ 0
+ 0
+ 5 1 1 0 0 1 1 9 zero_addr 12 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_0 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 8 max_addr 13 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_1 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 low_range 14 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_2 0 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_3 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 9 mid_range 15 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_4 0 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_5 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 10 high_range 16 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_6 0 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_7 0 0 0 0 0
+ 0
+
+ 9 DIRECTION 19 0 0 0 0 0 0 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_8 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_8 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 1 0 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 4 1 1 0 0 1 1 4 read 20 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_9 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 5 write 21 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_a 0 0 0 0 0 0 0
+ 0
+ 1 4 0 0 1 1 22 write_followed_by_read 23 0 0 4 0 -1 0 0 0 0 0 0 1 2 0 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_a 0 0 0 0 0 0 0
+ 0
+ 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_9 0 0 0 0 0 0 0
+ 0
+ 1 4 0 0 1 1 22 read_followed_by_write 24 0 0 4 0 -1 0 0 0 0 0 0 1 2 0 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_9 0 0 0 0 0 0 0
+ 0
+ 1 0 0 -1 0 4 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_a 0 0 0 0 0 0 0
+ 0
+
+ 4 SIZE 27 0 0 0 0 0 0 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_b 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_b 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 23 32 0 0 1 0 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 4 1 1 0 0 1 1 6 size_1 28 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_2 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 size_2 29 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_c 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 size_4 30 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_d 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 6 size_8 31 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_e 0 0 0 0 0 0 0
+ 0
+
+ 10 RESP_ERROR 34 0 0 0 0 0 0 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_f 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_f 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 -1 2 1 0 0 1 0 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 2 1 1 0 0 1 1 2 ok 35 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_a 0 0 0 0 0 0 0
+ 0
+ 1 1 0 0 1 1 5 error 36 0 0 1 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 99 kk_env_pkg_kk_coverage_11_0::kk_env_pkg_kk_coverage_11_0_kk_env_pkg_kk_coverage_11_0_cov_trans_fn_9 0 0 0 0 0 0 0
+ 0
+
+ 16 SIZE_X_DIRECTION 0 39 0 0 -1 0 0 0 0 2 2 1 0 -1 0 0 0
+ 0
+ 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 16 ADDR_X_DIRECTION 0 40 0 0 -1 0 0 0 0 2 0 1 0 -1 0 0 0
+ 0
+ 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+end_coverage_group

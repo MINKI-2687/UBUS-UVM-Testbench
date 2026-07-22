@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1763903037.596662991, "rt":6.27, "ut":6.49, "st":0.23}}
+{"vcselab":{"timestamp_begin":1763903043.913117779, "rt":0.20, "ut":0.12, "st":0.03}}
+{"link":{"timestamp_begin":1763903044.146307827, "rt":0.64, "ut":0.43, "st":0.11}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1763903037.273226929}
+{"VCS_COMP_START_TIME": 1763903037.273226929}
+{"VCS_COMP_END_TIME": 1763903044.871974748}
+{"VCS_USER_OPTIONS": "-kdb -full64 -debug_access+all -sverilog -timescale=1ns/1ps -ntb_opts uvm-1.2 -top kk_tb_top +incdir+../../KK_VIP +incdir+../../master_vip +incdir+../../slave_vip ../../KK_VIP/kk_master_if.sv ../../KK_VIP/kk_slave_if.sv ../../KK_VIP/kk_interconnect.sv ../../KK_VIP/packages/kk_stimulus_pkg.sv ../../KK_VIP/packages/kk_env_pkg.sv ../../KK_VIP/packages/kk_test_pkg.sv ../../KK_VIP/kk_tb_top.sv -l compile.log"}
+{"vcs1": {"peak_mem": 559924}}
+{"vcselab": {"peak_mem": 255456}}
